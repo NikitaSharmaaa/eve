@@ -1,0 +1,19 @@
+{
+  "total_papers": 128,
+  "total_chunks": 884,
+  "by_subtype": {
+    "HA": 176,
+    "OB_metabolic": 401,
+    "reproductive": 180,
+    "general": 127
+  },
+  "by_intervention": {
+    "medication": 312,
+    "supplement": 186,
+    "diet": 137,
+    "lifestyle": 231,
+    "general": 18
+  },
+  "chroma_dir": "./pcos_chroma_db",
+  "model": "all-MiniLM-L6-v2"
+}
